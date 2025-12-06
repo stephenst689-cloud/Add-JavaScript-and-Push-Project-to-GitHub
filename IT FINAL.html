@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+    <title>About Me</title>
+</head>
+<body>
+
+    <h1 id="main-header">A Webpage About Me</h1>
+
+    <img
+        src="https://static.vecteezy.com/system/resources/previews/012/101/776/original/icon-of-natural-20-d20-dice-roll-free-vector.jpg"
+        alt="20-sided dice"
+        id="main-image"
+    />
+
+    <!-- BUTTON #1 — Changes header text -->
+    <button id="header-button" onclick="toggleHeader()">
+        Change Header
+    </button>
+
+    <section>
+        <article>
+            <h2>Introduction</h2>
+
+            <p id="bio-text">
+                Hi, my name is Trystan. I'm from Huntington, WV. I am 19 and I like to play video games and pickle ball
+            </p>
+
+            <!-- BUTTON #2 — Changes color of intro text -->
+            <button id="color-button" onclick="changeColor()">
+                Make Text Blue
+            </button>
+
+            <!-- BUTTON #3 — Changes image -->
+            <button id="image-button" onclick="swapImage()">
+                Change Image
+            </button>
+
+            <div class="list-flex">
+                <div class="list">
+                    <h2>My Interests</h2>
+                    <ul>
+                        <li>Gaming</li>
+                        <li>Sports</li>
+                        <li>Photo Editing</li>
+                    </ul>
+                </div>
+
+                <div class="list">
+                    <h2>My Favorite Colors</h2>
+                    <ol>
+                        <li>Purple</li>
+                        <li>Blue</li>
+                        <li>Orange</li>
+                    </ol>
+                </div>
+            </div>
+
+            <!-- BUTTON #4 — Adds border to both lists -->
+            <button id="border-button" onclick="changeBorder()">
+                Add Borders
+            </button>
+        </article>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
